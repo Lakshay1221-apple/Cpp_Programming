@@ -9,7 +9,7 @@ class Employee {
 
     public:
 
-    Employee(string n, int id){
+    Employee(string n, int id){  
         name = n;
         id = id;
     }
