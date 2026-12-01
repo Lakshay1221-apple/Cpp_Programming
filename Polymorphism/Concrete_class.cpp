@@ -4,6 +4,8 @@ using namespace std;
 class Shape{
 
     public:
+        Shape(){cout << "Shape Constructor" << endl;}
+        
         virtual void area() = 0 ; // pure virtual function 
 }; 
 
