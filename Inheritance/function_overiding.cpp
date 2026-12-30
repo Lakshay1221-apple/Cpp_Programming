@@ -17,24 +17,25 @@ class Caluclator{
 // this is an example of function overriding 
 class Animal{
     public:
-        void sound(){
+        virtual void sound(){
             cout << "Animal sound" << endl; 
         }
 };
 
 class Dog : public Animal {
     public:
-        void sound(){
+        void sound() override{
             cout << "Dog sound" << endl; 
         }
 };
 
 int main(){
-    Animal a;
+    cout << "Constructing Dog" << endl;
+    Animal *ptr;
     Dog d;
 
-    a.sound();
-    d.sound();
+    ptr = &d;
 
-    d.Animal::sound(); // calling base class function from derived class object
+    ptr -> sound(); // this will call the sound function of Dog class because of function overriding
+    
 }

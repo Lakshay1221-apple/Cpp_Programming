@@ -11,6 +11,11 @@ class A{
     {
         cout << "Constructor of A" << endl;
     }
+
+    ~A()
+    {
+        cout << "Destructor of A" << endl;
+    }
 };
 
 class B : public A{
@@ -18,6 +23,11 @@ class B : public A{
     B()
     {
         cout << "Constructor of B" << endl;
+    }
+
+    ~B()
+    {
+        cout << "Destructor of B" << endl;
     }
 };
 
@@ -27,6 +37,11 @@ class C : public B{
     {
         cout << "Constructor of C" << endl;
     }
+
+    ~C()
+    {
+        cout << "Destructor of C" << endl;
+    }
 };
 
 class D : public C{
@@ -35,6 +50,11 @@ class D : public C{
     {
         cout << "Constructor of D" << endl;
     }
+
+    ~D()
+    {
+        cout << "Destructor of D" << endl;
+    }
 };
 
 class E : public D{
@@ -42,6 +62,11 @@ class E : public D{
     E()
     {
         cout << "Constructor of E" << endl;
+    }
+
+    ~E()
+    {
+        cout << "Destructor of E" << endl;
     }
 };
 
@@ -69,6 +94,13 @@ int main (){
 
     cout << "Constructing E" << endl;
     E e1;   
+
+    cout << endl;
+
+    cout << "Destructing E" << endl;
+    E e2;
+
+    cout << endl;   
 
     return 0;
 }
