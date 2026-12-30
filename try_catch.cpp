@@ -4,7 +4,7 @@ using namespace std;
 class Base{
     public:
         void display(){
-            cout << "i am inside the base class" << endl;
+            cout << "i am inside the base class" << endl; 
         }
 };
 
@@ -21,9 +21,11 @@ int main(){
 
     try{
         throw Derived();
-    } catch (Base &b){
+    }
+     catch (Base &b){
         b.display();
     }
+
     catch(Derived &d){
         d.display();
     }
