@@ -21,6 +21,14 @@ class Base{
             return temp;
         }
 
+        friend Base operator + (Base obj1, Base obj2);
+
+};
+
+Base operator + (Base obj1, Base obj2){
+    Base temp;
+    temp.x = obj1.x + obj2.x;
+    return temp;
 };
 
 class Multiplication{
